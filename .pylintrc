@@ -1,0 +1,9 @@
+[MAIN]
+py-version=3.9
+ignore-patterns=^\.venv$
+
+[MESSAGES CONTROL]
+disable=missing-module-docstring
+
+[FORMAT]
+max-line-length=88
